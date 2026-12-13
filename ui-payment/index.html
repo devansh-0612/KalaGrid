@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KalaGrid Payment Test</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Razorpay Checkout -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="payment-card">
+
+        <h1>KalaGrid</h1>
+
+        <p class="subtitle">Payment Service Test</p>
+
+        <div class="booking-info">
+            <p><strong>Booking ID:</strong> <span id="bookingId">101</span></p>
+            <p><strong>Movie:</strong> Test Movie</p>
+            <p><strong>Amount:</strong> ₹499</p>
+        </div>
+
+        <button id="payButton">
+            Pay ₹499
+        </button>
+
+        <div id="status" class="status">
+            Ready for payment
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

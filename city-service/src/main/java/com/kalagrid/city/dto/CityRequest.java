@@ -1,0 +1,17 @@
+package com.kalagrid.city.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+public class CityRequest {
+
+    private String name;
+    private String state;
+    private String country;
+}
