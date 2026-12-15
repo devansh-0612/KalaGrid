@@ -28,7 +28,7 @@ public class PaymentNotificationConsumer {
 
         // Temporary test email
         emailService.sendPaymentSuccessEmail(
-                "tusharagrawal975@gmail.com",
+                "devanshj1212@gmail.com",
                 event.getBookingId(),
                 event.getRazorpayPaymentId()
         );
